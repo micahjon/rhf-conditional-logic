@@ -1,6 +1,6 @@
 # Changelog / Releases
 
-## [Unreleased]
+## [0.2.0] - 2026-12-02
 
 ### Modern React Hook Form and Zod compatibility
 

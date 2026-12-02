@@ -238,12 +238,12 @@ const pruned = pruneHiddenFields(draft, conditions);
 
 Each library release lists its supported React Hook Form versions in `peerDependencies`, which npm normally checks during installation.
 
-| Library version | React Hook Form |
-| --- | --- |
-| `0.1.2` (current npm release) | `^7.0.0` |
-| `0.2.0` (unreleased) | `^7.55.0` |
+| Library version               | React Hook Form |
+| ----------------------------- | --------------- |
+| `0.1.2`                       | `^7.0.0`        |
+| `0.2.0` (current npm release) | `^7.55.0`       |
 
-The examples with separate types for form values and submitted data, plus `pruneHiddenFields(values, conditions)`, require the upcoming `0.2.0` release.
+The examples with separate types for form values and submitted data, plus `pruneHiddenFields(values, conditions)`, require the `0.2.0` release.
 
 The `0.2.0` examples use Zod `3.25.76` or `4` with `@hookform/resolvers` `5.2.2+`, installed separately. Zod 4 requires TypeScript `5.5+` with `strict` enabled.
 
